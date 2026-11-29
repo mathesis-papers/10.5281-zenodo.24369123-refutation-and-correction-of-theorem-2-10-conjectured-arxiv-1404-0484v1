@@ -1,14 +1,14 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "kok-jaco-addition-law-refutation",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/kok-jaco-addition-law-refutation",
-  "site_url": "https://papers.trureturing.org/kok-jaco-addition-law-refutation/",
   "doi": "10.5281/zenodo.24369124",
   "reading": {
     "en": "https://papers.trureturing.org/kok-jaco-addition-law-refutation/en/",
     "zh": "https://papers.trureturing.org/kok-jaco-addition-law-refutation/zh/"
   },
+  "repository_url": "https://github.com/mathesis-papers/kok-jaco-addition-law-refutation",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/kok-jaco-addition-law-refutation/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "kok-jaco-addition-law-refutation"
 }
